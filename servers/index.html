@@ -25,7 +25,7 @@
   "@id": "https://bravemaniagames.com.au/servers/#webpage",
   "url": "https://bravemaniagames.com.au/servers/",
   "name": "ARK Survival Ascended PvE Server Maps & Ports | BraveRevo AU/NZ",
-  "description": "All BraveRevo PvE maps for ARK: Survival Ascended, with Steam and Epic join addresses, joining steps, rates and how no-wipe works.",
+  "description": "All 12 BraveRevo PvE maps for ARK: Survival Ascended, including Dragontopia. Direct join and Steam query addresses, joining steps, rates and how no-wipe works.",
   "inLanguage": "en-AU",
   "isPartOf": {
     "@type": "WebSite",
@@ -37,7 +37,7 @@
     "name": "ARK: Survival Ascended"
   },
   "primaryImageOfPage": "https://bravemaniagames.com.au/servers/assets/servers-og.jpg",
-  "dateModified": "2026-12-03"
+  "dateModified": "2026-12-30"
 }
 </script>
 
@@ -63,7 +63,7 @@
 </script>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="All BraveRevo PvE maps for ARK: Survival Ascended, with Steam and Epic join addresses, joining steps, AU/NZ rates and how no-wipe works.">
+    <meta name="description" content="All 12 BraveRevo PvE maps for ARK: Survival Ascended, including Dragontopia. Direct join and Steam query addresses, joining steps, rates and how no-wipe works.">
     <meta name="author" content="Bravemania Games">
     <meta name="theme-color" content="#071207">
 
@@ -72,7 +72,7 @@
     <meta property="og:site_name" content="Bravemania Games">
     <meta property="og:url" content="https://bravemaniagames.com.au/servers/">
     <meta property="og:title" content="ARK Survival Ascended PvE Server Maps &amp; Ports | BraveRevo AU/NZ">
-    <meta property="og:description" content="All BraveRevo PvE maps for ARK: Survival Ascended, with Steam and Epic join addresses, joining steps, AU/NZ rates and how no-wipe works.">
+    <meta property="og:description" content="All 12 BraveRevo PvE maps for ARK: Survival Ascended, including Dragontopia. Direct join and Steam query addresses, joining steps, rates and how no-wipe works.">
     <meta property="og:image" content="https://bravemaniagames.com.au/servers/assets/servers-og.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -83,7 +83,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://bravemaniagames.com.au/servers/">
     <meta name="twitter:title" content="ARK Survival Ascended PvE Server Maps &amp; Ports | BraveRevo AU/NZ">
-    <meta name="twitter:description" content="All BraveRevo PvE maps for ARK: Survival Ascended, with Steam and Epic join addresses, joining steps, AU/NZ rates and how no-wipe works.">
+    <meta name="twitter:description" content="All 12 BraveRevo PvE maps for ARK: Survival Ascended, including Dragontopia. Direct join and Steam query addresses, joining steps, rates and how no-wipe works.">
     <meta name="twitter:image" content="https://bravemaniagames.com.au/servers/assets/servers-og.jpg">
     <meta name="twitter:image:alt" content="Jagged mountains glowing at dusk above a misty prehistoric jungle valley">
 
@@ -597,6 +597,7 @@
         }
 
         .map:hover,
+        .map:target,
         .map:focus-within {
             background: rgba(255, 107, 53, 0.075);
         }
@@ -607,6 +608,19 @@
             font-size: 31px;
             line-height: 1.05;
             letter-spacing: 0.05em;
+        }
+
+        .tag-new {
+            display: inline-block;
+            margin-left: 6px;
+            padding: 3px 9px;
+            font: 700 15px/1.2 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            vertical-align: 4px;
+            color: #140a03;
+            background: var(--accent);
+            border-radius: 6px;
         }
 
         .map dl {
@@ -1257,96 +1271,105 @@
             <div class="wrap">
                 <div class="board">
                     <div class="board-intro">
-                        <h2 class="section-title" id="maps-title">All 11 maps</h2>
-                        <p>Every map uses the hostname <span class="host">braverevo.ddns.net</span>. Only the port changes, and each map has one Steam address and one Epic / direct address.</p>
+                        <h2 class="section-title" id="maps-title">All 12 maps</h2>
+                        <p>Every map uses the hostname <span class="host">braverevo.ddns.net</span>. Only the port changes. The direct join address carries the game port. The Steam query address is for looking a server up, so don't count on it to connect you.</p>
+                        <p class="capacity"><strong>224 player slots:</strong> 20 on each of the 11 survival maps, plus 4 on Club ARK.</p>
                         <noscript><p>Copy buttons need JavaScript. You can still select any address and copy it yourself.</p></noscript>
                     </div>
                     <div class="map-columns" aria-hidden="true">
                         <span>Map</span>
-                        <span>Steam join address</span>
-                        <span>Epic / direct join address</span>
+                        <span>Steam query address</span>
+                        <span>Direct join address</span>
                     </div>
                     <ol class="map-list">
                         <li class="map">
                             <h3>The Island</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27015</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27015" data-label="The Island Steam address">Copy<span class="visually-hidden"> The Island Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7777</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7777" data-label="The Island Epic / direct address">Copy<span class="visually-hidden"> The Island Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27015</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27015" data-label="The Island Steam query address">Copy<span class="visually-hidden"> The Island Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7777</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7777" data-label="The Island direct join address">Copy<span class="visually-hidden"> The Island direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Scorched Earth</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27016</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27016" data-label="Scorched Earth Steam address">Copy<span class="visually-hidden"> Scorched Earth Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7779</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7779" data-label="Scorched Earth Epic / direct address">Copy<span class="visually-hidden"> Scorched Earth Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27016</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27016" data-label="Scorched Earth Steam query address">Copy<span class="visually-hidden"> Scorched Earth Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7779</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7779" data-label="Scorched Earth direct join address">Copy<span class="visually-hidden"> Scorched Earth direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Aberration</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27017</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27017" data-label="Aberration Steam address">Copy<span class="visually-hidden"> Aberration Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7781</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7781" data-label="Aberration Epic / direct address">Copy<span class="visually-hidden"> Aberration Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27017</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27017" data-label="Aberration Steam query address">Copy<span class="visually-hidden"> Aberration Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7781</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7781" data-label="Aberration direct join address">Copy<span class="visually-hidden"> Aberration direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Ragnarok</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27018</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27018" data-label="Ragnarok Steam address">Copy<span class="visually-hidden"> Ragnarok Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7783</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7783" data-label="Ragnarok Epic / direct address">Copy<span class="visually-hidden"> Ragnarok Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27018</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27018" data-label="Ragnarok Steam query address">Copy<span class="visually-hidden"> Ragnarok Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7783</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7783" data-label="Ragnarok direct join address">Copy<span class="visually-hidden"> Ragnarok direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Extinction</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27019</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27019" data-label="Extinction Steam address">Copy<span class="visually-hidden"> Extinction Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7785</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7785" data-label="Extinction Epic / direct address">Copy<span class="visually-hidden"> Extinction Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27019</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27019" data-label="Extinction Steam query address">Copy<span class="visually-hidden"> Extinction Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7785</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7785" data-label="Extinction direct join address">Copy<span class="visually-hidden"> Extinction direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Astraeos</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27025</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27025" data-label="Astraeos Steam address">Copy<span class="visually-hidden"> Astraeos Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7787</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7787" data-label="Astraeos Epic / direct address">Copy<span class="visually-hidden"> Astraeos Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27025</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27025" data-label="Astraeos Steam query address">Copy<span class="visually-hidden"> Astraeos Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7787</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7787" data-label="Astraeos direct join address">Copy<span class="visually-hidden"> Astraeos direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>The Center</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27027</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27027" data-label="The Center Steam address">Copy<span class="visually-hidden"> The Center Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7789</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7789" data-label="The Center Epic / direct address">Copy<span class="visually-hidden"> The Center Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27027</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27027" data-label="The Center Steam query address">Copy<span class="visually-hidden"> The Center Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7789</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7789" data-label="The Center direct join address">Copy<span class="visually-hidden"> The Center direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Valguero</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27029</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27029" data-label="Valguero Steam address">Copy<span class="visually-hidden"> Valguero Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7791</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7791" data-label="Valguero Epic / direct address">Copy<span class="visually-hidden"> Valguero Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27029</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27029" data-label="Valguero Steam query address">Copy<span class="visually-hidden"> Valguero Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7791</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7791" data-label="Valguero direct join address">Copy<span class="visually-hidden"> Valguero direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
-                            <h3>ClubArk</h3>
+                            <h3>Club ARK</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27031</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27031" data-label="ClubArk Steam address">Copy<span class="visually-hidden"> ClubArk Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7793</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7793" data-label="ClubArk Epic / direct address">Copy<span class="visually-hidden"> ClubArk Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27031</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27031" data-label="Club ARK Steam query address">Copy<span class="visually-hidden"> Club ARK Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7793</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7793" data-label="Club ARK direct join address">Copy<span class="visually-hidden"> Club ARK direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Lost Colony</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27033</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27033" data-label="Lost Colony Steam address">Copy<span class="visually-hidden"> Lost Colony Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7795</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7795" data-label="Lost Colony Epic / direct address">Copy<span class="visually-hidden"> Lost Colony Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27033</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27033" data-label="Lost Colony Steam query address">Copy<span class="visually-hidden"> Lost Colony Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7795</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7795" data-label="Lost Colony direct join address">Copy<span class="visually-hidden"> Lost Colony direct join address</span></button></dd></div>
                             </dl>
                         </li>
                         <li class="map">
                             <h3>Genesis 1</h3>
                             <dl>
-                                <div class="address"><dt>Steam join address</dt><dd><code>braverevo.ddns.net:<span class="port">27035</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27035" data-label="Genesis 1 Steam address">Copy<span class="visually-hidden"> Genesis 1 Steam address</span></button></dd></div>
-                                <div class="address address--direct"><dt>Epic / direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7797</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7797" data-label="Genesis 1 Epic / direct address">Copy<span class="visually-hidden"> Genesis 1 Epic / direct address</span></button></dd></div>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27035</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27035" data-label="Genesis 1 Steam query address">Copy<span class="visually-hidden"> Genesis 1 Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7797</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7797" data-label="Genesis 1 direct join address">Copy<span class="visually-hidden"> Genesis 1 direct join address</span></button></dd></div>
+                            </dl>
+                        </li>
+                        <!-- Newest map. When another map is added, move the "New" tag to it. -->
+                        <li class="map" id="dragontopia">
+                            <h3>Dragontopia <span class="tag-new">New</span></h3>
+                            <dl>
+                                <div class="address"><dt>Steam query address</dt><dd><code>braverevo.ddns.net:<span class="port">27037</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:27037" data-label="Dragontopia Steam query address">Copy<span class="visually-hidden"> Dragontopia Steam query address</span></button></dd></div>
+                                <div class="address address--direct"><dt>Direct join address</dt><dd><code>braverevo.ddns.net:<span class="port">7799</span></code><button type="button" class="copy" data-copy="braverevo.ddns.net:7799" data-label="Dragontopia direct join address">Copy<span class="visually-hidden"> Dragontopia direct join address</span></button></dd></div>
                             </dl>
                         </li>
                     </ol>
                 </div>
-                <p class="board-note">These addresses match the listing on the official ARK forum, last edited 5 October 2026 and checked on 4 November 2026. They are published connection details, not a live status check. For current server status, ask on <a href="https://discord.gg/Cxjp4RVSW9" target="_blank" rel="noopener noreferrer">Discord</a>.</p>
+                <p class="board-note">These are published connection details, not a live status check. For current server status, ask on <a href="https://discord.gg/Cxjp4RVSW9" target="_blank" rel="noopener noreferrer">Discord</a>.</p>
             </div>
         </section>
 
@@ -1365,16 +1388,16 @@
                     </ol>
                     <div>
                         <div class="platform">
-                            <h3>Steam</h3>
-                            <p>Use the server browser first. The forum lists the 27000-range addresses as Steam join addresses, but that port may be a browser or query port and not the game port, so it may not work as a direct connection.</p>
+                            <h3>Steam query address</h3>
+                            <p>Steam uses this 27000-range port to look up a server's details. It isn't the game port, so it may not work as a direct connection. Use the server browser first.</p>
                         </div>
                         <div class="platform platform--direct">
-                            <h3>Epic and direct connections</h3>
-                            <p>Use the Epic / direct address, which carries the game port. If your in-game console is available, enter <code>open braverevo.ddns.net:7777</code>, swapping 7777 for your map's Epic / direct port. This may not work on every platform.</p>
+                            <h3>Direct join address</h3>
+                            <p>This one carries the game port. If the server browser doesn't show your map and your in-game console is available, enter <code>open braverevo.ddns.net:7777</code>, swapping 7777 for your map's direct join port. This may not work on every platform.</p>
                         </div>
                         <div class="platform">
                             <h3>Xbox and PlayStation</h3>
-                            <p>The listing names Steam and Epic, and console access isn't confirmed here. Please ask on Discord before planning to join from a console.</p>
+                            <p>Console access isn't confirmed here. Please ask on Discord before planning to join from a console.</p>
                         </div>
                         <div class="platform">
                             <h3>If a map feels laggy after joining</h3>
